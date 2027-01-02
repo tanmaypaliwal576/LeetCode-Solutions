@@ -122,6 +122,7 @@ This repository is maintained for learning, interview preparation, and education
 | [0035-search-insert-position](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
@@ -274,6 +275,7 @@ This repository is maintained for learning, interview preparation, and education
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -344,6 +346,7 @@ This repository is maintained for learning, interview preparation, and education
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0733-flood-fill](https://github.com/tanmaypaliwal576/LeetCode-Solutions/tree/master/0733-flood-fill) |
 ## Backtracking
 |  |
